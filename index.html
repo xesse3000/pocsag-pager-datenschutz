@@ -24,7 +24,7 @@ hr { margin: 3rem 0; border: 0; border-top: 1px solid #8886; }
 
 <h2>Was die App auf deinem Gerät speichert</h2>
 <ul>
-<li><strong>Empfangene Meldungen:</strong> Zeit, Pageradresse (RIC), Inhalt und Empfangsqualität. Gespeichert werden alle empfangenen Meldungen, auch solche, deren RIC nicht in deiner Liste steht. Behalten werden die neuesten 5000.</li>
+<li><strong>Empfangene Meldungen:</strong> Zeit, Pageradresse (RIC), Inhalt und Empfangsqualität. Gespeichert werden nur Meldungen an RICs aus deiner Liste und selbst ausgelöste Testmeldungen, höchstens die neuesten 5000. Alle anderen verwirft die App sofort, sie zeigt nur deren Anzahl an.</li>
 <li><strong>Einstellungen:</strong> IP-Adresse und Benutzername des Funkgeräts, Frequenz, Empfangsart, deine RIC-Liste mit Namen und die gesicherten Werte des Funkgeräts.</li>
 <li><strong>Passwort des Funkgeräts:</strong> im Schlüsselbund von iOS, nur auf diesem Gerät.</li>
 </ul>
@@ -43,7 +43,7 @@ hr { margin: 3rem 0; border: 0; border-top: 1px solid #8886; }
 <h2>Wann Daten dein Gerät verlassen</h2>
 <ul>
 <li><strong>Export:</strong> Wenn du Meldungen als CSV-Datei teilst, gehen sie an das Ziel, das du auswählst.</li>
-<li><strong>Datensicherung:</strong> Meldungen und Einstellungen können in deiner Gerätesicherung enthalten sein, zum Beispiel in iCloud. Dafür gelten die Bestimmungen von Apple.</li>
+<li><strong>Datensicherung:</strong> Einstellungen und RIC-Liste können in deiner Gerätesicherung enthalten sein, zum Beispiel in iCloud. Dafür gelten die Bestimmungen von Apple. Die empfangenen Meldungen nimmt die App von der Sicherung aus.</li>
 <li><strong>App Store und TestFlight:</strong> Apple verarbeitet Daten zu Download und Betrieb nach eigenen Bestimmungen. Der Anbieter kann von Apple Statistiken und Absturzberichte erhalten. Bei TestFlight können Testende zusätzlich mit Name, E-Mail-Adresse, Geräteangaben und Rückmeldungen sichtbar sein. Der Anbieter verwendet diese Angaben nur, um die App zu testen und zu verbessern.</li>
 <li><strong>Anfragen:</strong> Schreibst du dem Anbieter, verwendet er deine Angaben nur, um die Anfrage zu beantworten, und löscht sie, sobald sie dafür nicht mehr nötig sind.</li>
 </ul>
@@ -56,7 +56,7 @@ hr { margin: 3rem 0; border: 0; border-top: 1px solid #8886; }
 <ul>
 <li>Meldungen löschst du einzeln oder alle zusammen unter «Meldungen».</li>
 <li>Das Passwort löschst du, indem du das Feld unter «Einstellungen» leerst. Tu das, bevor du die App entfernst, denn iOS kann Einträge im Schlüsselbund danach behalten.</li>
-<li>Mit der App entfernt iOS auch die übrigen gespeicherten Daten vom Gerät. Bereits exportierte Dateien und Sicherungen bleiben bestehen.</li>
+<li>Mit der App entfernt iOS auch die übrigen gespeicherten Daten vom Gerät. Bereits exportierte Dateien und Einstellungen in Sicherungen bleiben bestehen.</li>
 </ul>
 
 <h2>Deine Rechte</h2>
@@ -73,7 +73,7 @@ hr { margin: 3rem 0; border: 0; border-top: 1px solid #8886; }
 <h2>Privacy policy (English summary)</h2>
 <p>POCSAG Pager has no server, no user accounts, no advertising and no analytics. The developer does not receive the messages or settings stored in the app.</p>
 <ul>
-<li><strong>Stored on your device:</strong> all received pager messages (the latest 5000), your settings and RIC list, and the radio password (in the iOS Keychain, on this device only). Messages and settings may be included in your device backup.</li>
+<li><strong>Stored on your device:</strong> pager messages addressed to RICs in your own list and test messages (the latest 5000; all others are discarded immediately), your settings and RIC list, and the radio password (in the iOS Keychain, on this device only). Settings and the RIC list may be included in your device backup; messages are excluded from it.</li>
 <li><strong>Network:</strong> the app connects only to the radio address you enter. The radio's protocol is not encrypted, so use a network you trust.</li>
 <li><strong>Permissions:</strong> local network (to reach the radio) and notifications (created on the device). The app does not use the microphone, location, contacts or photos.</li>
 <li><strong>Sharing:</strong> messages leave the app only when you export them. Apple may give the developer statistics, crash reports and TestFlight tester details and feedback, which are used only to test and improve the app.</li>
